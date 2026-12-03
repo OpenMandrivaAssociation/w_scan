@@ -3,11 +3,11 @@
 Summary:	Channel scan tool for DVB-T and DVB-C
 Name:		w_scan
 Version:	0
-Release:	0.%{date}.1
+Release:	0.%{date}.2
 Source0:	%{name}-%{date}.tar.bz2
 License:	GPLv2+
 Group:	Video
-Url:	https://edafe.org/vdr/w_scan/
+Url:	https://www.gen2vdr.de/wirbel/w_scan_cpp/index2.html
 BuildRequires:	autoconf
 BuildRequires:	automake
 BuildRequires:	libtool-base
